@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SistemaInventario.Datos/SistemaInventario.Datos.csproj" />
+  <Project Path="SistemaInventario.Entidades/SistemaInventario.Entidades.csproj" />
+  <Project Path="SistemaInventario.Negocio/SistemaInventario.Negocio.csproj" />
+  <Project Path="SistemaInventario.Presentacion1/SistemaInventario.Presentacion1.csproj" />
+</Solution>
